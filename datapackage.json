@@ -79,7 +79,7 @@
   "views": [
     {
       "name": "broad",
-      "title": "The dollar lost 7% in 2025, its worst year since 2007, and won back 5% in 2026",
+      "title": "The dollar lost 7% in 2025, its worst year since 2007, and won back 5% by 18 December 2026",
       "description": "The Federal Reserve's broad dollar index each business day since 2006, weighted by trade, not adjusted for inflation. It peaked at 130 on 13 January 2025, fell to 117 on 29 January 2026 and stood at 126 on 18 December 2026. The axis does not start at zero.",
       "resources": [
         "daily"
