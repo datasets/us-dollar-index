@@ -18,7 +18,7 @@ A dollar index sums up many exchange rates in one number. The Fed weighs each cu
 - **This is not the DXY.** [The index traders usually quote](https://www.ice.com/publicdocs/ICE_USDX_Brochure.pdf) covers six currencies, more than half of it the euro, with weights that date from 1973 and changed only when the euro arrived. This one is wider and follows today's trade.
 - **History moves a little.** The Fed updates the weights about once a year, and past values can change slightly.
 - **Not adjusted for inflation.** For that, by country, see [effective exchange rates](https://datahub.io/core/effective-exchange-rates).
-- **Yearly changes compare the last business day of each year.** 2026 stops at 18 December.
+- **Yearly changes compare the last business day of each year.** The 2026 figures here run to 18 December.
 - **For single currencies**, see [exchange rates](https://datahub.io/core/exchange-rates).
 
 ## Source and licence
