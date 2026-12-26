@@ -140,7 +140,8 @@
                 },
                 "scale": {
                   "zero": false,
-                  "nice": true
+                  "nice": true,
+                  "domainMin": 80
                 }
               },
               "tooltip": [
@@ -202,7 +203,8 @@
                 },
                 "scale": {
                   "zero": false,
-                  "nice": true
+                  "nice": true,
+                  "domainMin": 80
                 }
               },
               "text": {
@@ -254,59 +256,8 @@
                 },
                 "scale": {
                   "zero": false,
-                  "nice": true
-                }
-              },
-              "text": {
-                "field": "lab",
-                "type": "nominal"
-              }
-            }
-          },
-          {
-            "transform": [
-              {
-                "filter": "datum.day == '2026-01-29'"
-              },
-              {
-                "calculate": "toNumber(datum.broad)",
-                "as": "v"
-              },
-              {
-                "calculate": "'Jan 2026: 117'",
-                "as": "lab"
-              }
-            ],
-            "mark": {
-              "type": "text",
-              "fontSize": 13,
-              "fontWeight": 600,
-              "color": "#6b7280",
-              "align": "right",
-              "dx": 6,
-              "dy": 30
-            },
-            "encoding": {
-              "x": {
-                "field": "d",
-                "type": "temporal",
-                "axis": {
-                  "title": "",
-                  "format": "%Y",
-                  "tickCount": 5,
-                  "grid": false
-                }
-              },
-              "y": {
-                "field": "v",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Dollar index, January 2006 = 100",
-                  "tickCount": 5
-                },
-                "scale": {
-                  "zero": false,
-                  "nice": true
+                  "nice": true,
+                  "domainMin": 80
                 }
               },
               "text": {
@@ -357,7 +308,8 @@
                 },
                 "scale": {
                   "zero": false,
-                  "nice": true
+                  "nice": true,
+                  "domainMin": 80
                 }
               },
               "text": {
